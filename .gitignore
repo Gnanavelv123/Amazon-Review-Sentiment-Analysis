@@ -1,0 +1,16 @@
+# Dataset (keep locally, don't upload)
+data/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Trained model (large generated file)
+models/*.joblib
+
+# IDE settings
+.vscode/

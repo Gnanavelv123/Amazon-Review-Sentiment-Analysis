@@ -1,0 +1,19 @@
+AMAZON REVIEW SENTIMENT ANALYSIS - TUNED MODEL
+==================================================
+
+Decision Threshold: 0.36
+Accuracy: 0.9754
+Positive Precision: 0.9884
+Positive Recall: 0.9864
+Positive F1-score: 0.9874
+Macro F1-score: 0.7518
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative       0.50      0.54      0.52       162
+    Positive       0.99      0.99      0.99      6464
+
+    accuracy                           0.98      6626
+   macro avg       0.74      0.76      0.75      6626
+weighted avg       0.98      0.98      0.98      6626
